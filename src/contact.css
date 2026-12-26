@@ -1,0 +1,18 @@
+#contact{background:radial-gradient(ellipse at 80% 50%,color-mix(in srgb,var(--color-accent) 5%,transparent),transparent 55%)}
+.contact-layout{display:grid;grid-template-columns:1fr 1.12fr;align-items:center;gap:6%}
+.contact-layout>div,.message-form>div{min-width:0}
+#contact h2{font-size:clamp(36px,3.65vw,56px)}
+#contact address>* ,footer a{display:flex;align-items:center;gap:12px;min-height:44px;transition:color .2s}
+#contact address svg{width:19px;color:var(--color-accent);flex:none}
+#contact address{overflow-wrap:anywhere;color:var(--color-muted)}
+footer a{gap:5px}
+footer a:hover,#contact a:hover{color:var(--color-accent)}
+.message-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 16px;padding:clamp(20px,3vw,44px);background:linear-gradient(135deg,var(--color-panel),var(--color-night));border:1px solid color-mix(in srgb,var(--color-muted) 22%,transparent);border-radius:22px}
+.message-form label{font-size:14px;font-weight:550}
+.message-form :is(input,textarea){display:block;width:100%;margin-top:8px;background:var(--color-night);padding:12px 14px;border-radius:9px;border:1px solid color-mix(in srgb,var(--color-muted) 57%,transparent);transition:border-color .2s}
+.message-form textarea{resize:vertical;min-height:120px}
+.message-form [aria-invalid=true]{border-color:#ff9d99}
+.message-form :is(input,textarea):focus{border-color:var(--color-accent);outline:2px solid color-mix(in srgb,var(--color-accent) 20%,transparent);outline-offset:1px}
+@media(width<960px){.contact-layout{grid-template-columns:100%;gap:36px}#contact .role{justify-content:start}}
+@media(width<560px){.message-form{grid-template-columns:100%}footer .wrap>div:last-child{column-gap:16px}#contact address{font-size:15px}}
+
